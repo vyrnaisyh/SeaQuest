@@ -1,0 +1,1787 @@
+
+/* ========================================
+   SEAQUEST - OCEAN ADVENTURE WEBSITE
+======================================== */
+
+/* =========================
+   1. GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    color: #ffffff;
+    background: #031b38;
+}
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+
+/* =========================
+   2. NAVBAR
+========================= */
+
+.navbar {
+    position: absolute;
+    top: 45px;
+    left: 5%;
+    width: 90%;
+    z-index: 10;
+
+    padding: 15px 0;
+    background: transparent;
+}
+
+.navbar-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 900;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* NAVIGATION MENU */
+.navbar-menu {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.navbar-menu a {
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navbar-menu a:hover {
+    color: #9beaff;
+}
+
+/* ADMIN LINK */
+.navbar-menu .admin-link {
+    color: #ffffff;
+}
+
+/* EXPLORE NOW BUTTON */
+.nav-button {
+    display: inline-block;
+    padding: 11px 22px;
+
+    background: #d9f6ff;
+    color: #0876b4;
+
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 800;
+    white-space: nowrap;
+
+    transition: 0.3s ease;
+}
+
+.nav-button:hover {
+    background: #ffffff;
+    color: #0876b4;
+    transform: translateY(-2px);
+}
+
+
+
+/* =========================
+   3. HOME HERO SECTION
+========================= */
+
+
+.hero {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    width: calc(100% - 56px);
+    min-height: calc(100vh - 56px);
+
+    margin: 28px;
+    padding: 150px 5% 80px;
+
+    overflow: hidden;
+    border-radius: 25px;
+
+    background: linear-gradient(
+        120deg,
+        #079ce9 0%,
+        #078de0 48%,
+        #0755bd 100%
+    );
+}
+
+
+
+/* =========================
+   4. HERO TEXT
+========================= */
+
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+
+    width: 48%;
+    max-width: 570px;
+    min-width: 0;
+
+    text-align: left;
+}
+
+
+.hero-label {
+    display: inline-block;
+
+    margin-bottom: 22px;
+
+    color: #d5f7ff;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    width: 100%;
+    max-width: 100%;
+
+    margin-bottom: 25px;
+
+    color: #ffffff;
+    font-size: clamp(42px, 4.5vw, 68px);
+    font-weight: 900;
+    line-height: 1.12;
+
+    overflow-wrap: break-word;
+}
+
+.hero-content h1 span {
+    display: block;
+    white-space: normal;
+}
+
+.hero-content p {
+    width: 100%;
+    max-width: 490px;
+
+    margin-bottom: 32px;
+
+    color: #e1f7ff;
+    font-size: 17px;
+    line-height: 1.8;
+
+    overflow-wrap: break-word;
+}
+
+
+/* =========================
+   5. HERO BUTTON
+========================= */
+
+.hero-button {
+    display: inline-block;
+
+    padding: 15px 28px;
+
+    background: #b9edff;
+    color: #0876b4;
+
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 900;
+
+    transition: 0.3s ease;
+}
+
+.hero-button:hover {
+    background: #ffffff;
+    transform: translateY(-4px);
+}
+
+
+
+/* =========================
+   6. HERO IMAGE
+========================= */
+
+.hero-art {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    z-index: 1;
+
+    width: 53%;
+    height: 100%;
+
+    overflow: hidden;
+
+    /* Lengkungan besar di sisi kiri */
+    border-radius: 45% 0 0 45%;
+
+    background: #0752c4;
+}
+
+.ocean-illustration {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-art::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+
+    pointer-events: none;
+
+    background: linear-gradient(
+        90deg,
+        rgba(7, 156, 233, 0.55) 0%,
+        transparent 35%
+    );
+}
+
+
+
+
+/* =========================
+   7. ABOUT SECTION
+========================= */
+
+.about-section {
+    padding: 100px 6%;
+
+    background: #062b50;
+    text-align: center;
+}
+
+.section-label {
+    color: #65d9ff;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.about-section h2 {
+    margin: 18px 0;
+
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 900;
+}
+
+.about-section p {
+    max-width: 650px;
+    margin: 0 auto;
+
+    color: #c8e8f7;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   8. FOOTER
+========================= */
+
+.footer {
+    margin-top: 80px;
+    padding: 45px 20px;
+
+    background: #031b38;
+    color: #ffffff;
+    text-align: center;
+}
+
+.footer h3 {
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.footer p {
+    margin-bottom: 10px;
+    color: #d0e8f3;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+
+/* =========================
+   9. TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 1024px) {
+
+
+    .hero-content h1 {
+        font-size: clamp(38px, 5vw, 54px);
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-art {
+        height: 360px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+}
+
+
+/* =========================
+   10. MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        top: 15px;
+        left: 5%;
+        width: 90%;
+    }
+
+    .navbar-content {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    
+@media (max-width: 768px) {
+
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        width: calc(100% - 24px);
+        min-height: 850px;
+
+        margin: 12px;
+        padding: 150px 25px 350px;
+
+        gap: 30px;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-art {
+        top: auto;
+        right: 0;
+        bottom: 0;
+
+        width: 100%;
+        height: 42%;
+
+        border-radius: 50% 50% 0 0;
+    }
+}
+
+
+    .about-section {
+        padding: 75px 25px;
+    }
+
+    .about-section h2 {
+        font-size: 30px;
+    }
+
+    .about-section p {
+        font-size: 15px;
+    }
+
+    .footer {
+        margin-top: 40px;
+    }
+}
+
+
+/* =========================
+   HOW TO PLAY SECTION
+========================= */
+
+.how-section {
+    padding: 110px 6%;
+    background: #031b38;
+    text-align: center;
+}
+
+.how-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.how-section h2 {
+    margin: 18px 0;
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 900;
+}
+
+.how-description {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #c8e8f7;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.how-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.how-card {
+    position: relative;
+    padding: 35px 25px;
+
+    background: #082d50;
+    border: 1px solid rgba(150, 220, 255, 0.12);
+    border-radius: 22px;
+
+    transition: 0.3s ease;
+}
+
+.how-card:hover {
+    transform: translateY(-8px);
+    background: #10436c;
+}
+
+.step-number {
+    color: #65d9ff;
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.step-icon {
+    margin: 20px 0;
+    font-size: 45px;
+}
+
+.how-card h3 {
+    margin-bottom: 12px;
+    color: #ffffff;
+    font-size: 21px;
+}
+
+.how-card p {
+    color: #c8e8f7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .how-section {
+        padding: 75px 25px;
+    }
+
+    .how-section h2 {
+        font-size: 32px;
+    }
+
+    .how-steps {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 35px;
+    }
+}
+
+
+/* =========================
+   FEATURES SECTION
+========================= */
+
+.features-section {
+    padding: 110px 6%;
+    background: #062b50;
+    text-align: center;
+}
+
+.features-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.features-section h2 {
+    margin: 18px 0;
+    color: #fff;
+    font-size: 42px;
+    font-weight: 900;
+}
+
+.features-description {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #c8e8f7;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.feature-card {
+    padding: 35px 30px;
+    background: #0b3b65;
+    border: 1px solid rgba(150, 220, 255, 0.12);
+    border-radius: 22px;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    background: #104a78;
+}
+
+.feature-icon {
+    margin-bottom: 20px;
+    font-size: 42px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+    color: #fff;
+    font-size: 21px;
+}
+
+.feature-card p {
+    color: #c8e8f7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .features-section {
+        padding: 75px 25px;
+    }
+
+    .features-section h2 {
+        font-size: 32px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 35px;
+    }
+}
+
+
+/* =========================
+   OCEAN DISCOVERY SECTION
+========================= */
+
+
+/* =========================
+   OCEAN DISCOVERY SECTION
+========================= */
+
+.discovery-section {
+    padding: 100px 4%;
+    background: #031b38;
+    text-align: center;
+}
+
+.discovery-container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.discovery-section h2 {
+    margin: 18px 0;
+    color: #fff;
+    font-size: 42px;
+    font-weight: 900;
+}
+
+.discovery-description {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #c8e8f7;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* INTRODUCTION */
+
+.reef-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    margin-top: 50px;
+    padding: 25px;
+    background: #082d50;
+    border: 1px solid rgba(150, 220, 255, 0.12);
+    border-radius: 24px;
+    text-align: left;
+}
+
+.reef-intro-image {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    border-radius: 18px;
+    background: #10436c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reef-intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 10px;
+}
+
+.reef-intro-content > span,
+.discovery-heading > span {
+    color: #65d9ff;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.reef-intro-content h3 {
+    margin: 14px 0;
+    color: #fff;
+    font-size: 27px;
+}
+
+.reef-intro-content p {
+    color: #c8e8f7;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.reef-fun-fact {
+    margin-top: 15px;
+    padding: 15px;
+    background: rgba(101, 217, 255, 0.09);
+    border-left: 3px solid #65d9ff;
+    border-radius: 8px;
+}
+
+/* ANIMAL HEADING */
+
+.discovery-heading {
+    margin-top: 75px;
+}
+
+.discovery-heading h3 {
+    margin: 13px 0;
+    color: #fff;
+    font-size: 30px;
+}
+
+.discovery-heading p {
+    color: #c8e8f7;
+    font-size: 15px;
+}
+
+/* ANIMAL CARDS */
+
+.discovery-grid {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 25px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.discovery-card {
+    width: 100%;
+    min-width: 0;
+    align-self: start;
+    overflow: hidden;
+    background: #082d50;
+    border: 1px solid rgba(150, 220, 255, 0.12);
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+.discovery-card:hover {
+    transform: translateY(-6px);
+    background: #10436c;
+}
+
+.discovery-image {
+    width: 100%;
+    height: 210px;
+    overflow: hidden;
+    background: #10436c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.discovery-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 12px;
+    transition: 0.4s ease;
+}
+
+.discovery-card:hover .discovery-image img {
+    transform: scale(1.03);
+}
+
+.discovery-content {
+    padding: 23px;
+}
+
+.animal-number {
+    color: #65d9ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.discovery-content h3 {
+    margin: 10px 0 4px;
+    color: #fff;
+    font-size: 21px;
+}
+
+.scientific-name {
+    color: #8dcce8;
+    font-size: 12px;
+    font-style: italic;
+}
+
+.discovery-content > p:not(.scientific-name) {
+    min-height: 48px;
+    margin-top: 13px;
+    color: #c8e8f7;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* EXPLORE MORE */
+
+.discovery-card details {
+    margin-top: 18px;
+    border-top: 1px solid rgba(150, 220, 255, 0.15);
+}
+
+.discovery-card summary {
+    padding-top: 16px;
+    color: #65d9ff;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    list-style: none;
+}
+
+.discovery-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.discovery-card summary::after {
+    content: "+";
+    float: right;
+    font-size: 20px;
+}
+
+.discovery-card details[open] summary::after {
+    content: "−";
+}
+
+.animal-details {
+    padding-top: 18px;
+}
+
+.animal-details h4 {
+    margin: 15px 0 5px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.animal-details p {
+    color: #c8e8f7;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.animal-fact {
+    margin-top: 18px;
+    padding: 15px;
+    background: rgba(101, 217, 255, 0.09);
+    border-left: 3px solid #65d9ff;
+    border-radius: 8px;
+}
+
+.animal-fact strong {
+    color: #65d9ff;
+    font-size: 13px;
+}
+
+.animal-fact p {
+    margin-top: 8px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .discovery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .discovery-section {
+        padding: 75px 25px;
+    }
+
+    .discovery-section h2 {
+        font-size: 32px;
+    }
+
+    .reef-intro {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .reef-intro-image {
+        height: 240px;
+    }
+
+    .discovery-heading {
+        margin-top: 60px;
+    }
+}
+
+@media (max-width: 600px) {
+    .discovery-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+
+/* EXTRA HEADING */
+.extra-heading {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.extra-heading > span {
+    color: #65d9ff;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.extra-heading h3 {
+    margin: 15px 0;
+    color: #fff;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.extra-heading p {
+    color: #c8e8f7;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* THREATS SECTION */
+.threats-section {
+    margin-top: 100px;
+    padding: 55px 35px;
+    background: #082d50;
+    border: 1px solid rgba(150, 220, 255, 0.12);
+    border-radius: 25px;
+}
+
+.threats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 40px;
+}
+
+.threat-card {
+    padding: 25px 20px;
+    background: #0b3b65;
+    border-radius: 18px;
+    border: 1px solid rgba(150, 220, 255, 0.1);
+    transition: 0.3s ease;
+}
+
+.threat-card:hover {
+    transform: translateY(-6px);
+    background: #104a78;
+}
+
+.extra-icon {
+    margin-bottom: 18px;
+    font-size: 35px;
+}
+
+.threat-card h4,
+.protect-card h4 {
+    margin-bottom: 12px;
+    color: #fff;
+    font-size: 17px;
+}
+
+.threat-card p,
+.protect-card p {
+    color: #c8e8f7;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.extra-fact {
+    margin-top: 30px;
+    padding: 22px 25px;
+    background: rgba(255, 190, 90, 0.09);
+    border-left: 4px solid #ffc36b;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.extra-fact strong {
+    color: #ffc36b;
+    font-size: 15px;
+}
+
+.extra-fact p {
+    margin-top: 8px;
+    color: #c8e8f7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* PROTECT SECTION */
+.protect-section {
+    margin-top: 75px;
+    padding: 55px 35px;
+    background: linear-gradient(145deg, #073d5d, #07516a);
+    border: 1px solid rgba(150, 220, 255, 0.15);
+    border-radius: 25px;
+}
+
+.protect-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 40px;
+}
+
+.protect-card {
+    padding: 25px 20px;
+    background: rgba(3, 27, 56, 0.65);
+    border: 1px solid rgba(150, 220, 255, 0.12);
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+.protect-card:hover {
+    transform: translateY(-6px);
+    background: rgba(8, 65, 95, 0.9);
+}
+
+.protect-message {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-top: 30px;
+    padding: 25px;
+    background: rgba(101, 217, 255, 0.1);
+    border-radius: 16px;
+    text-align: left;
+}
+
+.protect-message-icon {
+    font-size: 40px;
+}
+
+.protect-message h4 {
+    margin-bottom: 8px;
+    color: #65d9ff;
+    font-size: 19px;
+}
+
+.protect-message p {
+    color: #c8e8f7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .threats-grid,
+    .protect-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .threats-section,
+    .protect-section {
+        margin-top: 60px;
+        padding: 35px 20px;
+    }
+
+    .extra-heading h3 {
+        font-size: 25px;
+    }
+
+    .protect-message {
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 500px) {
+    .threats-grid,
+    .protect-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================
+   11. SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        padding: 9px 17px;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 145px 20px 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-art {
+        height: 240px;
+        min-height: 240px;
+    }
+}
+
+
+/* ================================
+   FAQ SECTION
+================================ */
+
+.faq-section {
+    padding: 110px 6%;
+    background: #031b38;
+    text-align: center;
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.faq-section h2 {
+    margin: 18px 0;
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 900;
+}
+
+.faq-description {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    color: #c8e8f7;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.faq-item {
+    padding: 22px 25px;
+    background: #0b3b65;
+    border: 1px solid rgba(150, 220, 255, 0.12);
+    border-radius: 16px;
+    transition: 0.3s ease;
+}
+
+.faq-item:hover {
+    background: #104a78;
+    transform: translateY(-3px);
+}
+
+.faq-item summary {
+    position: relative;
+    padding-right: 35px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: -4px;
+    color: #65d9ff;
+    font-size: 24px;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item p {
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(150, 220, 255, 0.15);
+    color: #c8e8f7;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .faq-section {
+        padding: 75px 25px;
+    }
+
+    .faq-section h2 {
+        font-size: 32px;
+    }
+
+    .faq-description {
+        font-size: 14px;
+    }
+
+    .faq-item {
+        padding: 20px;
+    }
+
+    .faq-item summary {
+        font-size: 14px;
+    }
+}
+
+
+
+
+/* ========================================
+   ABOUT PAGE - SEAQUEST
+======================================== */
+
+
+/* =========================
+   1. ABOUT HERO
+========================= */
+
+.about-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    width: calc(100% - 56px);
+    min-height: calc(100vh - 56px);
+
+    margin: 28px;
+    padding: 150px 5% 80px;
+
+    overflow: hidden;
+    border-radius: 25px;
+
+    background: #031b38;
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 3;
+
+    width: 48%;
+    max-width: 570px;
+
+    text-align: left;
+}
+
+.about-hero-content .section-label {
+    display: inline-block;
+    margin-bottom: 22px;
+}
+
+.about-hero-content h1 {
+    margin-bottom: 25px;
+
+    color: #ffffff;
+    font-size: clamp(42px, 4.5vw, 68px);
+    font-weight: 900;
+    line-height: 1.12;
+}
+
+.about-hero-content h1 span {
+    display: block;
+    color: #65d9ff;
+}
+
+.about-hero-content p {
+    max-width: 490px;
+    margin-bottom: 32px;
+
+    color: #c8e8f7;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.about-hero-image {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    z-index: 1;
+
+    width: 53%;
+    height: 100%;
+
+    overflow: hidden;
+    border-radius: 45% 0 0 45%;
+    background: #0752c4;
+}
+
+.about-hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+.about-hero-image::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+
+    background: linear-gradient(
+        90deg,
+        rgba(3, 27, 56, 0.55),
+        transparent 35%
+    );
+}
+
+
+/* =========================
+   2. OUR STORY
+========================= */
+
+.about-introduction {
+    padding: 110px 7%;
+    background: #062b50;
+}
+
+.about-intro-container {
+    max-width: 1150px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-intro-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 45%;
+    flex-shrink: 0;
+}
+
+.about-intro-image img {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+
+    object-fit: contain;
+    border-radius: 12px;
+
+    filter: drop-shadow(
+        0 15px 20px rgba(0, 0, 0, 0.25)
+    );
+
+    transition: 0.3s ease;
+}
+
+.about-intro-image img:hover {
+    transform: translateY(-8px);
+}
+
+.about-intro-content {
+    flex: 1;
+}
+
+.about-intro-content h2 {
+    margin: 18px 0;
+
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.about-intro-content p {
+    margin-bottom: 18px;
+
+    color: #c8e8f7;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =========================
+   3. WHY SEAQUEST
+========================= */
+
+.why-seaquest-section {
+    padding: 100px 7%;
+    background: #031b38;
+}
+
+.why-seaquest-container {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.why-seaquest-container h2 {
+    margin: 18px 0;
+
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.why-seaquest-container p {
+    margin-bottom: 18px;
+
+    color: #c8e8f7;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =========================
+   4. OUR VALUES
+========================= */
+
+.our-values-section {
+    padding: 110px 7%;
+    background: #062b50;
+    text-align: center;
+}
+
+.our-values-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.our-values-container h2 {
+    margin: 18px 0;
+
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.values-description {
+    max-width: 650px;
+    margin: 0 auto;
+
+    color: #c8e8f7;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+
+    margin-top: 50px;
+}
+
+.values-card {
+    padding: 35px 25px;
+
+    background: #0b3b65;
+    border: 1px solid rgba(150, 220, 255, 0.12);
+    border-radius: 22px;
+
+    transition: 0.3s ease;
+}
+
+.values-card:hover {
+    transform: translateY(-7px);
+    background: #104a78;
+}
+
+.values-icon {
+    margin-bottom: 20px;
+    font-size: 42px;
+}
+
+.values-card h3 {
+    margin-bottom: 12px;
+
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 900;
+}
+
+.values-card p {
+    color: #c8e8f7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   5. OUR LEARNING GOALS
+========================= */
+
+.objectives-section {
+    padding: 110px 7%;
+    background: #031b38;
+}
+
+.objectives-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.objectives-content h2 {
+    margin: 18px 0;
+
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.objectives-content p {
+    margin-bottom: 25px;
+
+    color: #c8e8f7;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.objectives-content ul {
+    padding: 0;
+    list-style: none;
+}
+
+.objectives-content li {
+    position: relative;
+    padding: 12px 15px 12px 35px;
+
+    color: #c8e8f7;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.objectives-content li::before {
+    content: "✦";
+    position: absolute;
+    left: 5px;
+
+    color: #65d9ff;
+}
+
+
+/* =========================
+   6. CLOSING
+========================= */
+
+.about-closing-section {
+    position: relative;
+    margin: 28px;
+    padding: 85px 30px;
+
+    overflow: hidden;
+    border-radius: 25px;
+
+    background: linear-gradient(
+        120deg,
+        #079ce9,
+        #0755bd
+    );
+
+    text-align: center;
+}
+
+.about-closing-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.about-closing-content .section-label {
+    color: #d5f7ff;
+}
+
+.about-closing-content h2 {
+    margin: 18px 0;
+
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 900;
+}
+
+.about-closing-content p {
+    margin-bottom: 30px;
+
+    color: #e1f7ff;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.about-closing-content .hero-button {
+    background: #d9f6ff;
+    color: #0876b4;
+}
+
+
+/* =========================
+   7. ABOUT RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .about-intro-container {
+        gap: 35px;
+    }
+
+    .about-intro-content h2,
+    .why-seaquest-container h2,
+    .our-values-container h2,
+    .objectives-content h2 {
+        font-size: 34px;
+    }
+
+    .values-grid {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* HERO */
+
+    .about-hero {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        width: calc(100% - 24px);
+        min-height: 850px;
+
+        margin: 12px;
+        padding: 150px 25px 350px;
+    }
+
+    .about-hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .about-hero-content h1 {
+        font-size: 36px;
+    }
+
+    .about-hero-content p {
+        font-size: 15px;
+    }
+
+    .about-hero-image {
+        top: auto;
+        right: 0;
+        bottom: 0;
+
+        width: 100%;
+        height: 42%;
+
+        border-radius: 50% 50% 0 0;
+    }
+
+    /* OUR STORY */
+
+    .about-introduction {
+        padding: 75px 25px;
+    }
+
+    .about-intro-container {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .about-intro-image {
+        width: 100%;
+    }
+
+    .about-intro-image img {
+        max-width: 280px;
+    }
+
+    .about-intro-content {
+        text-align: center;
+    }
+
+    /* WHY SEAQUEST */
+
+    .why-seaquest-section {
+        padding: 75px 25px;
+    }
+
+    /* OUR VALUES */
+
+    .our-values-section {
+        padding: 75px 25px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 35px;
+    }
+
+    /* LEARNING GOALS */
+
+    .objectives-section {
+        padding: 75px 25px;
+    }
+
+    /* CLOSING */
+
+    .about-closing-section {
+        margin: 12px;
+        padding: 65px 25px;
+    }
+
+    .about-closing-content h2 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .about-intro-content h2,
+    .why-seaquest-container h2,
+    .our-values-container h2,
+    .objectives-content h2 {
+        font-size: 30px;
+    }
+
+    .about-closing-content h2 {
+        font-size: 28px;
+    }
+
+    .about-closing-content p {
+        font-size: 14px;
+    }
+}
