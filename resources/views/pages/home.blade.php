@@ -275,7 +275,7 @@
 
                 <div class="discovery-image">
                     <img
-                        src="{{ $hewan->gambar_url }}"
+                        src="{{ asset(str_starts_with($hewan->gambar, 'uploads/') ? $hewan->gambar : 'images/' . $hewan->gambar) }}"
                         alt="{{ $hewan->nama }}"
                     >
                 </div>
